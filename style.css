@@ -513,11 +513,9 @@ nav img {
     font-size: 25px;
     text-align: center;
   }
-  .makeup_section .makeup {
-    transform: translateX(-20%);
-  }
   .makeup_section .makeup::before {
-    transform: translateX(20%);
+    transform: translateX(10%);
+    width: 90px;
   }
 }
 
@@ -962,6 +960,12 @@ footer div:first-child {
 
   .about_info p {
     font-size: 18px;
+  }
+  .makeup_section.makeup {
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .aboutimg_cont img,
